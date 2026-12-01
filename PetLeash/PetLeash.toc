@@ -1,6 +1,6 @@
-## Interface: 120105
+## Interface: 120107
 ## Title: |cffd6bfa3PetLeash|r
-## Version: 4.1.0
+## Version: 4.11
 ## SavedVariablesPerCharacter: PetLeashDB
 ## LoadSavedVariablesFirst: 1
 ## Author: River

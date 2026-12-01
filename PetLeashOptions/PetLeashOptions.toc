@@ -1,6 +1,6 @@
-## Interface: 120105
+## Interface: 120107
 ## Title: |cffd6bfa3PetLeash|r |cff947d66Options|r
-## Version: 4.1.0
+## Version: 4.11
 ## Author: River
 ## Notes: Configuration for PetLeash
 ## RequiredDeps: PetLeash

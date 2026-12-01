@@ -1,3 +1,6 @@
+### December 1, 2026 ###
+* Update TOC for 12.1.7.
+
 ### October 13, 2026 ###
 * Update TOC for 12.1.5.
 
